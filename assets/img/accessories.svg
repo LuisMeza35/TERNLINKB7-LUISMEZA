@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#111"/>
+  <g fill="none" stroke="#f4f4f4" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="130" y="210" width="260" height="230" rx="24"/><path d="M180 210v-64h160v64"/>
+    <path d="M520 210h240v260H520z"/><path d="M560 210v-72h160v72"/>
+    <path d="M880 230h190l-35 220H915z"/><path d="M900 230l-36-70"/>
+    <path d="M170 560h220M530 560h230M885 560h210" stroke="#d7ff29"/>
+  </g>
+</svg>

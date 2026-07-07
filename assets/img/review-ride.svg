@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+  <defs><radialGradient id="rg" cx="60%" cy="42%" r="62%"><stop offset="0" stop-color="#202020"/><stop offset=".7" stop-color="#0a0a0a"/><stop offset="1" stop-color="#050505"/></radialGradient></defs>
+  <rect width="1600" height="900" fill="url(#rg)"/>
+  <path d="M0 680h1600" stroke="#242424" stroke-width="4"/>
+  <g opacity=".38" fill="#171717"><rect x="120" y="160" width="190" height="520"/><rect x="1260" y="90" width="220" height="590"/><rect x="970" y="230" width="140" height="450"/></g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M760 255c46 24 76 78 80 138" stroke="#f4f4f4" stroke-width="18"/>
+    <path d="M766 382l-92 132M820 404l72 122" stroke="#f4f4f4" stroke-width="18"/>
+    <circle cx="738" cy="214" r="42" fill="#f4f4f4" stroke="#f4f4f4" stroke-width="8"/>
+    <circle cx="560" cy="650" r="110" stroke="#f4f4f4" stroke-width="16"/>
+    <circle cx="1030" cy="650" r="110" stroke="#f4f4f4" stroke-width="16"/>
+    <path d="M560 650 710 450 810 650 560 650ZM810 650 950 470 1030 650 810 650Z" stroke="#d7ff29" stroke-width="18"/>
+    <path d="M710 450h220" stroke="#d7ff29" stroke-width="20"/>
+  </g>
+</svg>
